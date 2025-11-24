@@ -1,0 +1,41 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "worklog",
+  "title": "Worklog",
+  "description": "Log work entries to a daily worklog file",
+  "icon": "command-icon.png",
+  "author": "diogobeda",
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "add-entry",
+      "title": "Add Worklog Entry",
+      "description": "Add a new entry to your worklog",
+      "mode": "view"
+    },
+    {
+      "name": "view-worklog",
+      "title": "View Worklog",
+      "description": "View your worklog entries organized by day",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.67.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.8",
+    "@types/node": "20.8.10",
+    "@types/react": "18.2.27",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
